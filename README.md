@@ -26,7 +26,24 @@ I turn fuzzy requirements into software people can actually use every day — ag
 - **A design workbench** — a Vue + Claude Chat module: SSE streaming, multi-model adapters, prompt validation and marketing copy workflows.
 - **A 3D career-chat site** — React 19 + Three.js + an agent runtime, streaming answers on top of a public, low-sensitivity career corpus.
 
-## 02 / Selected work
+## 02 / Agent skill library
+
+I maintain [`zk-skills`](https://github.com/zk-skills), a public GitHub Organization for reusable Agent Skills. Each skill has its own repository so it can be installed, versioned and maintained independently.
+
+**[Explore the organization](https://github.com/zk-skills)** · [Browse all repositories](https://github.com/orgs/zk-skills/repositories)
+
+| Skill repository | What it does |
+| :--- | :--- |
+| [premium-cover-design](https://github.com/zk-skills/premium-cover-design) | Publication cover design system with recipes, layouts, typography pairings, credit systems and quality gates. |
+| [human-ui](https://github.com/zk-skills/human-ui) | Frontend design engine for distinctive, high-end interfaces without generic AI styling. |
+| [image-gen](https://github.com/zk-skills/image-gen) | OpenAI / NewAPI-compatible image generation toolkit with sync, async and batch workflows. |
+| [manga-studio](https://github.com/zk-skills/manga-studio) | Comic workflow from story, character and worldbuilding inputs to panels, layouts and final prompts. |
+| [deck-image-prompting](https://github.com/zk-skills/deck-image-prompting) | Page-by-page image prompt system for visually consistent image-led presentations. |
+| [marketing-deep-research](https://github.com/zk-skills/marketing-deep-research) | Evidence-constrained reconstruction of observable marketing Deep Research workflows. |
+| [super-creazy-html-ppt-in-work](https://github.com/zk-skills/super-creazy-html-ppt-in-work) | High-end single-file HTML presentation generator with themes, layouts, SVG icons and animation. |
+| [elegant-ancient-narrative-style](https://github.com/zk-skills/elegant-ancient-narrative-style) | Turns modern text into restrained, contemporary prose with an elegant classical narrative sensibility. |
+
+## 03 / Selected work
 
 ### Local-first document editing — [`vue-onlyoffice-local`](https://github.com/zuoanCo/vue-onlyoffice-local) · [live demo](https://onlyoffice.zkhi.top)
 DOCX / XLSX / PPTX open as Blob URLs and edited entirely in the browser: no uploads, no document server. One zero-dependency core plus adapters for Vue 2/3, React, Angular and vanilla JS. 9 stars
@@ -46,7 +63,7 @@ A tree component for Vue 3 that folds a wide range of everyday tree requirements
 ### Seedance Story Director — [`Seedance-Story-Director-Plugin`](https://github.com/zuoanCo/Seedance-Story-Director-Plugin)
 An enterprise-native OpenClaw plugin: a story text becomes an executable shot plan, Seedance 2.0 renders the clips, and the pieces are assembled locally into a deliverable short video. 2 stars
 
-## 03 / Upstream contributions
+## 04 / Upstream contributions
 
 | Project | What I worked on |
 | :--- | :--- |
@@ -56,14 +73,14 @@ An enterprise-native OpenClaw plugin: a story text becomes an executable shot pl
 | [penpot/penpot](https://github.com/penpot/penpot) | Plugin API: context-menu contributions, non-modal panels/dialogs and anchor-based placement helpers |
 | [vueuse/vueuse](https://github.com/vueuse/vueuse) · [shlinkio/shlink](https://github.com/shlinkio/shlink) · [Trae-AI/TRAE](https://github.com/Trae-AI/TRAE) | Issue reports and fixes around scrolling, access limits and model support |
 
-## 04 / Stack
+## 05 / Stack
 
 **Frontend** — TypeScript · JavaScript · Vue 3 · React 19 · Vite · Three.js · Tailwind
 **AI & agents** — Agent runtimes · MCP · RAG · long-term memory · OpenAI-compatible Responses API · DeepSeek Harness (ACP)
 **Backend & infra** — Python · FastAPI · Flask · Flutter · Docker Compose · Nginx · Linux · MySQL
 **Tooling** — PowerShell · Rust · GitHub Actions · VS Code
 
-## 05 / Telemetry
+## 06 / Telemetry
 
 <div align="center">
   <img src="./assets/zk-telemetry.svg" width="100%" alt="zk - activity telemetry: commits, pull requests, repos and stars" />
