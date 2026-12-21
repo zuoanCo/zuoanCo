@@ -22,7 +22,8 @@ I turn fuzzy requirements into software people can actually use every day — ag
 
 ## 01 / Now
 
-- **OpenViking** — pushing time-range filters, bounded query-cache TTL and compile-pipeline media evidence upstream ([PR #7324](https://github.com/volcengine/OpenViking/pull/7324), [#6905](https://github.com/volcengine/OpenViking/pull/6905), [#6942](https://github.com/volcengine/OpenViking/pull/6942)).
+- **OpenViking** — shipping studio and cache fixes upstream: add-resource dialog scrolling ([#9398](https://github.com/volcengine/OpenViking/pull/9398)), connected-version footer ([#7744](https://github.com/volcengine/OpenViking/pull/7744)) and bounded query-cache TTL on shared Redis ([#6905](https://github.com/volcengine/OpenViking/pull/6905)); deterministic time-range filters still in review ([#7324](https://github.com/volcengine/OpenViking/pull/7324)).
+- **masq-rs** — a memory-safe, dnsmasq-compatible DNS daemon in Rust: DNS over UDP/TCP, local authority, TTL-aware cache, domain routing and a strict configuration checker.
 - **A design workbench** — a Vue + Claude Chat module: SSE streaming, multi-model adapters, prompt validation and marketing copy workflows.
 - **A 3D career-chat site** — React 19 + Three.js + an agent runtime, streaming answers on top of a public, low-sensitivity career corpus.
 
@@ -47,6 +48,9 @@ I maintain [`zk-skills`](https://github.com/zk-skills), a public GitHub Organiza
 
 ### Local-first document editing — [`vue-onlyoffice-local`](https://github.com/zuoanCo/vue-onlyoffice-local) · [live demo](https://onlyoffice.zkhi.top)
 DOCX / XLSX / PPTX open as Blob URLs and edited entirely in the browser: no uploads, no document server. One zero-dependency core plus adapters for Vue 2/3, React, Angular and vanilla JS. 9 stars
+
+### masq-rs — [`masq-rs`](https://github.com/zuoanCo/masq-rs)
+A memory-safe, dnsmasq-compatible DNS/DHCP daemon in Rust: DNS over UDP and TCP, longest-suffix local rules, TTL-aware positive and negative caching, domain-specific upstream routing and a strict dnsmasq-style configuration checker. Guarded by CI, CodeQL, cargo-audit and release automation.
 
 ### HalluciGuard — [`halluciguard`](https://github.com/zuoanCo/halluciguard) · [live demo](https://halluciguard.zkhi.top)
 A reliability layer between the model and the user. Claim-level verification, grounding checks, consistency analysis and citation verification turn *"I think this answer is good"* into a score you can reason about. 1 star
